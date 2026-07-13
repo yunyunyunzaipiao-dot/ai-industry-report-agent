@@ -4,6 +4,16 @@ All notable changes to AI Pulse will be documented in this file.
 
 ---
 
+## [v0.5] - 2026-07-13
+
+### 新增
+- Agent 执行进度页 `/report/[id]`
+- 进度面板组件（进度条 + 7 步骤列表）
+- 单步骤卡片组件（状态图标、耗时、输入/输出、警告）
+- Demo 模拟执行流程（每阶段 1.5-2.5 秒）
+
+---
+
 ## [v0.4] - 2026-07-13
 
 ### 新增
