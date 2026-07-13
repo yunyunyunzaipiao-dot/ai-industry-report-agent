@@ -1,0 +1,572 @@
+[
+  {
+    "id": "signal_001",
+    "title": "OpenAI 发布 GPT-5，引入原生多模态推理与长期记忆",
+    "category": "foundation_models",
+    "eventDate": "2026-07-02",
+    "publishedAtFallback": "2026-07-02",
+    "companyOrProductIds": ["openai"],
+    "confirmedFacts": [
+      "OpenAI 于 2026-07-02 正式发布 GPT-5",
+      "支持原生多模态输入（文本、图像、音频、视频）",
+      "新增长期记忆能力，可跨会话保留用户偏好",
+      "上下文窗口扩展至 1M tokens",
+      "API 价格较 GPT-4o 降低 40%"
+    ],
+    "analysis": "基础模型竞争从参数规模转向实际可用性和用户体验。长期记忆的加入可能重塑 AI 助手产品的留存策略。",
+    "evidenceIds": ["evidence_001", "evidence_002"],
+    "sourceIds": ["source_001", "source_002"],
+    "independentSourceCount": 2,
+    "importanceScore": {
+      "total": 92,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 95, "weight": 0.3, "reason": "影响整个基础模型竞争格局", "evidenceIds": ["evidence_001"] },
+        { "key": "product_impact", "label": "产品影响", "score": 90, "weight": 0.25, "reason": "长期记忆和上下文扩展将改变产品设计", "evidenceIds": ["evidence_001"] },
+        { "key": "credibility", "label": "证据可信度", "score": 95, "weight": 0.2, "reason": "官方公告 + 多家媒体验证", "evidenceIds": ["evidence_001", "evidence_002"] },
+        { "key": "novelty", "label": "新颖程度", "score": 90, "weight": 0.15, "reason": "长期记忆为首次原生集成", "evidenceIds": ["evidence_001"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 88, "weight": 0.1, "reason": "直接改善日常使用体验", "evidenceIds": ["evidence_002"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI 产品与应用", "基础模型"],
+    "historicalRelation": "new"
+  },
+  {
+    "id": "signal_002",
+    "title": "Anthropic 发布 Claude 4.5，强调安全性和代码能力",
+    "category": "foundation_models",
+    "eventDate": "2026-07-05",
+    "companyOrProductIds": ["anthropic"],
+    "confirmedFacts": [
+      "Anthropic 于 2026-07-05 发布 Claude 4.5",
+      "在 SWE-bench 上达到 72% 解决率",
+      "引入 Constitutional AI 2.0 安全框架",
+      "支持 500K tokens 上下文窗口",
+      "新增工具使用编排能力"
+    ],
+    "analysis": "Claude 4.5 将竞争焦点转向代码执行可靠性和安全性，与 GPT-5 的多模态路线形成差异化竞争。",
+    "evidenceIds": ["evidence_003"],
+    "sourceIds": ["source_003"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 88,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 90, "weight": 0.3, "reason": "头部厂商新一轮模型发布", "evidenceIds": ["evidence_003"] },
+        { "key": "product_impact", "label": "产品影响", "score": 85, "weight": 0.25, "reason": "代码能力和安全性对编程工具影响大", "evidenceIds": ["evidence_003"] },
+        { "key": "credibility", "label": "证据可信度", "score": 95, "weight": 0.2, "reason": "官方公告", "evidenceIds": ["evidence_003"] },
+        { "key": "novelty", "label": "新颖程度", "score": 80, "weight": 0.15, "reason": "安全性框架为差异化方向", "evidenceIds": ["evidence_003"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 85, "weight": 0.1, "reason": "代码开发者直接受益", "evidenceIds": ["evidence_003"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["基础模型", "AI 编程工具"],
+    "historicalRelation": "continuation"
+  },
+  {
+    "id": "signal_003",
+    "title": "Cursor 完成 2 亿美元 C 轮融资，估值 90 亿美元",
+    "category": "ai_coding",
+    "eventDate": "2026-07-03",
+    "companyOrProductIds": ["cursor"],
+    "confirmedFacts": [
+      "Cursor（Anysphere）完成 2 亿美元 C 轮融资",
+      "由 a16z 领投，老股东跟投",
+      "投后估值 90 亿美元",
+      "融资将用于扩展团队和研发投入"
+    ],
+    "analysis": "AI 编程工具赛道持续吸引资本，Cursor 估值快速增长反映了市场对 AI-native IDE 的认可。",
+    "evidenceIds": ["evidence_004", "evidence_005"],
+    "sourceIds": ["source_004", "source_005"],
+    "independentSourceCount": 2,
+    "importanceScore": {
+      "total": 78,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 75, "weight": 0.3, "reason": "赛道资本热度指标", "evidenceIds": ["evidence_004"] },
+        { "key": "product_impact", "label": "产品影响", "score": 70, "weight": 0.25, "reason": "竞品获得充足资金可能加速功能迭代", "evidenceIds": ["evidence_004"] },
+        { "key": "credibility", "label": "证据可信度", "score": 95, "weight": 0.2, "reason": "官方公告 + 权威媒体报道", "evidenceIds": ["evidence_004", "evidence_005"] },
+        { "key": "novelty", "label": "新颖程度", "score": 70, "weight": 0.15, "reason": "AI 编程融资已非新闻但规模仍大", "evidenceIds": ["evidence_004"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 75, "weight": 0.1, "reason": "用户关心产品可持续性", "evidenceIds": ["evidence_005"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI 编程工具"],
+    "historicalRelation": "continuation"
+  },
+  {
+    "id": "signal_004",
+    "title": "GitHub Copilot 推出 Agent 模式，支持自主规划多步任务",
+    "category": "ai_coding",
+    "eventDate": "2026-07-06",
+    "companyOrProductIds": ["github_copilot"],
+    "confirmedFacts": [
+      "GitHub Copilot 于 2026-07-06 推出 Agent 模式（公测）",
+      "支持自主规划、分解和执行多步编程任务",
+      "可自动运行终端命令和测试",
+      "集成 GitHub Issues 和 Pull Requests 工作流",
+      "面向 Enterprise 用户优先开放"
+    ],
+    "analysis": "GitHub 将 Copilot 从代码补全工具升级为编程 Agent，直接对标 Cursor 和 Claude Code。AI 编程工具的竞争进入 Agent 阶段。",
+    "evidenceIds": ["evidence_006"],
+    "sourceIds": ["source_006"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 85,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 85, "weight": 0.3, "reason": "GitHub 体量将改变竞争格局", "evidenceIds": ["evidence_006"] },
+        { "key": "product_impact", "label": "产品影响", "score": 90, "weight": 0.25, "reason": "Agent 模式是重大产品升级", "evidenceIds": ["evidence_006"] },
+        { "key": "credibility", "label": "证据可信度", "score": 95, "weight": 0.2, "reason": "GitHub 官方博客", "evidenceIds": ["evidence_006"] },
+        { "key": "novelty", "label": "新颖程度", "score": 80, "weight": 0.15, "reason": "从补全到 Agent 是质变", "evidenceIds": ["evidence_006"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 80, "weight": 0.1, "reason": "开发者直接受益", "evidenceIds": ["evidence_006"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI 编程工具", "AI Agent"],
+    "historicalRelation": "acceleration"
+  },
+  {
+    "id": "signal_005",
+    "title": "Google DeepMind 开源 Gemini 2.5 Flash 模型权重",
+    "category": "open_source",
+    "eventDate": "2026-07-04",
+    "companyOrProductIds": ["google"],
+    "confirmedFacts": [
+      "Google DeepMind 在 Hugging Face 上发布 Gemini 2.5 Flash 开源权重",
+      "模型支持 Apache 2.0 许可证",
+      "参数量 27B，可在消费级 GPU 上运行",
+      "在 MMLU 上达到 78% 准确率"
+    ],
+    "analysis": "Google 将中等规模模型开源是对 Meta Llama 策略的直接回应。开源可能推动本地部署和隐私敏感场景的应用。",
+    "evidenceIds": ["evidence_007", "evidence_008"],
+    "sourceIds": ["source_007", "source_008"],
+    "independentSourceCount": 2,
+    "importanceScore": {
+      "total": 82,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 80, "weight": 0.3, "reason": "大厂开源策略变化", "evidenceIds": ["evidence_007"] },
+        { "key": "product_impact", "label": "产品影响", "score": 75, "weight": 0.25, "reason": "本地部署可能性增加", "evidenceIds": ["evidence_007"] },
+        { "key": "credibility", "label": "证据可信度", "score": 95, "weight": 0.2, "reason": "官方仓库 + 社区验证", "evidenceIds": ["evidence_007", "evidence_008"] },
+        { "key": "novelty", "label": "新颖程度", "score": 75, "weight": 0.15, "reason": "Google 开源大模型是新趋势", "evidenceIds": ["evidence_007"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 78, "weight": 0.1, "reason": "开发者可本地运行", "evidenceIds": ["evidence_008"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["开源项目", "基础模型"],
+    "historicalRelation": "new"
+  },
+  {
+    "id": "signal_006",
+    "title": "Anthropic 发布 Claude Agent SDK（TypeScript + Python）",
+    "category": "ai_agents",
+    "eventDate": "2026-07-07",
+    "companyOrProductIds": ["anthropic"],
+    "confirmedFacts": [
+      "Anthropic 发布 Claude Agent SDK，支持 TypeScript 和 Python",
+      "SDK 允许程序化调用搜索、文件、命令等工具",
+      "支持自定义 subagent 和权限控制",
+      "GitHub 仓库开源（Apache 2.0）"
+    ],
+    "analysis": "Agent SDK 降低了构建 AI Agent 应用的门槛。反映行业从对话式 AI 向任务执行式 AI 转变。",
+    "evidenceIds": ["evidence_009"],
+    "sourceIds": ["source_009"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 80,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 78, "weight": 0.3, "reason": "Agent 开发基础设施完善", "evidenceIds": ["evidence_009"] },
+        { "key": "product_impact", "label": "产品影响", "score": 85, "weight": 0.25, "reason": "降低 Agent 应用开发门槛", "evidenceIds": ["evidence_009"] },
+        { "key": "credibility", "label": "证据可信度", "score": 95, "weight": 0.2, "reason": "官方 GitHub 仓库", "evidenceIds": ["evidence_009"] },
+        { "key": "novelty", "label": "新颖程度", "score": 75, "weight": 0.15, "reason": "Agent SDK 赛道已有竞品", "evidenceIds": ["evidence_009"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 70, "weight": 0.1, "reason": "开发者可直接使用", "evidenceIds": ["evidence_009"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI Agent", "AI 编程工具"],
+    "historicalRelation": "acceleration"
+  },
+  {
+    "id": "signal_007",
+    "title": "Midjourney V7 发布，支持视频生成和 3D 资产导出",
+    "category": "creative_tech",
+    "eventDate": "2026-07-08",
+    "companyOrProductIds": ["midjourney"],
+    "confirmedFacts": [
+      "Midjourney V7 正式发布",
+      "新增视频生成能力（最长 30 秒）",
+      "支持导出 3D 资产（glTF 格式）",
+      "图像质量提升，支持 8K 输出",
+      "新增风格一致性控制参数"
+    ],
+    "analysis": "Midjourney 从图像生成扩展到视频和 3D，正式进入创意工具全栈竞争。",
+    "evidenceIds": ["evidence_010"],
+    "sourceIds": ["source_010"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 74,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 70, "weight": 0.3, "reason": "创意工具格局变化", "evidenceIds": ["evidence_010"] },
+        { "key": "product_impact", "label": "产品影响", "score": 72, "weight": 0.25, "reason": "创意工作者工作流变化", "evidenceIds": ["evidence_010"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方发布", "evidenceIds": ["evidence_010"] },
+        { "key": "novelty", "label": "新颖程度", "score": 75, "weight": 0.15, "reason": "视频和 3D 是新能力", "evidenceIds": ["evidence_010"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 65, "weight": 0.1, "reason": "创意技术从业者直接相关", "evidenceIds": ["evidence_010"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["数字艺术和创意技术"],
+    "historicalRelation": "new"
+  },
+  {
+    "id": "signal_008",
+    "title": "Perplexity 推出企业版，主打知识库搜索和合规",
+    "category": "ai_products",
+    "eventDate": "2026-07-09",
+    "companyOrProductIds": ["perplexity"],
+    "confirmedFacts": [
+      "Perplexity 发布 Enterprise 版本",
+      "支持企业内部知识库搜索",
+      "提供 SOC 2 Type II 合规认证",
+      "支持 SSO 和权限管理",
+      "定价为每用户每月 50 美元"
+    ],
+    "analysis": "Perplexity 从 C 端搜索转向 B 端企业市场，AI 搜索产品的商业化路径正在分化。",
+    "evidenceIds": ["evidence_011"],
+    "sourceIds": ["source_011"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 70,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 65, "weight": 0.3, "reason": "AI 搜索商业化路径分化", "evidenceIds": ["evidence_011"] },
+        { "key": "product_impact", "label": "产品影响", "score": 70, "weight": 0.25, "reason": "企业 AI 搜索竞争加剧", "evidenceIds": ["evidence_011"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方公告", "evidenceIds": ["evidence_011"] },
+        { "key": "novelty", "label": "新颖程度", "score": 65, "weight": 0.15, "reason": "企业版是自然延伸", "evidenceIds": ["evidence_011"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 60, "weight": 0.1, "reason": "产品经理可参考商业化策略", "evidenceIds": ["evidence_011"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI 产品与应用"],
+    "historicalRelation": "continuation"
+  },
+  {
+    "id": "signal_009",
+    "title": "Meta 发布 Llama 4 Scout 和 Maverick 模型",
+    "category": "foundation_models",
+    "eventDate": "2026-07-01",
+    "companyOrProductIds": ["meta"],
+    "confirmedFacts": [
+      "Meta 发布 Llama 4 系列两款模型：Scout 和 Maverick",
+      "均采用 MoE 架构",
+      "Scout 支持 10M tokens 上下文窗口",
+      "Maverick 针对推理能力优化",
+      "开源权重，支持商业使用"
+    ],
+    "analysis": "Meta 继续推动开源大模型发展，MoE 架构和超长上下文是技术亮点。",
+    "evidenceIds": ["evidence_012", "evidence_013"],
+    "sourceIds": ["source_012", "source_013"],
+    "independentSourceCount": 2,
+    "importanceScore": {
+      "total": 83,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 85, "weight": 0.3, "reason": "开源模型标杆", "evidenceIds": ["evidence_012"] },
+        { "key": "product_impact", "label": "产品影响", "score": 78, "weight": 0.25, "reason": "降低模型使用成本", "evidenceIds": ["evidence_012"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方 + 社区基准测试", "evidenceIds": ["evidence_012", "evidence_013"] },
+        { "key": "novelty", "label": "新颖程度", "score": 80, "weight": 0.15, "reason": "10M 上下文窗口是突破", "evidenceIds": ["evidence_012"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 75, "weight": 0.1, "reason": "开发者可自由使用", "evidenceIds": ["evidence_013"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["基础模型", "开源项目"],
+    "historicalRelation": "continuation"
+  },
+  {
+    "id": "signal_010",
+    "title": "Claude Code 用户反馈集中反映上下文遗忘和费用不可控",
+    "category": "ai_coding",
+    "eventDate": "2026-07-10",
+    "companyOrProductIds": ["anthropic"],
+    "confirmedFacts": [
+      "基于公开社区 126 条去重反馈的分析",
+      "31 条（24.6%）涉及上下文遗忘问题",
+      "22 条（17.5%）涉及费用不可控",
+      "18 条（14.3%）涉及误删文件风险",
+      "反馈主要来自 Reddit r/ClaudeAI 和 GitHub Issues"
+    ],
+    "analysis": "AI 编程工具的核心痛点集中在可靠性和成本可控性上，而非模型能力本身。",
+    "evidenceIds": ["evidence_014"],
+    "sourceIds": ["source_014"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 72,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 60, "weight": 0.3, "reason": "反映 AI 编程工具共性问题", "evidenceIds": ["evidence_014"] },
+        { "key": "product_impact", "label": "产品影响", "score": 85, "weight": 0.25, "reason": "直接指导产品改进方向", "evidenceIds": ["evidence_014"] },
+        { "key": "credibility", "label": "证据可信度", "score": 75, "weight": 0.2, "reason": "公开社区样本，存在平台偏差", "evidenceIds": ["evidence_014"] },
+        { "key": "novelty", "label": "新颖程度", "score": 60, "weight": 0.15, "reason": "已知问题但量化数据有参考价值", "evidenceIds": ["evidence_014"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 85, "weight": 0.1, "reason": "直接影响产品决策", "evidenceIds": ["evidence_014"] }
+      ]
+    },
+    "confidence": "medium",
+    "impactAreas": ["AI 编程工具"],
+    "historicalRelation": "continuation",
+    "warnings": ["样本仅来自公开社区，不代表全部用户"]
+  },
+  {
+    "id": "signal_011",
+    "title": "欧盟 AI Act 执行细则生效，要求通用 AI 模型透明度报告",
+    "category": "ai_products",
+    "eventDate": "2026-07-06",
+    "companyOrProductIds": [],
+    "confirmedFacts": [
+      "欧盟 AI Act 通用 AI 模型透明度条款于 2026-07-06 正式生效",
+      "要求模型提供方发布技术文档和训练数据摘要",
+      "违规罚款最高可达全球营收的 3%",
+      "适用于所有在欧盟市场提供服务的模型"
+    ],
+    "analysis": "监管合规将成为 AI 公司的必要成本。透明度要求可能推动模型文档标准化。",
+    "evidenceIds": ["evidence_015"],
+    "sourceIds": ["source_015"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 71,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 80, "weight": 0.3, "reason": "影响所有在欧盟运营的 AI 公司", "evidenceIds": ["evidence_015"] },
+        { "key": "product_impact", "label": "产品影响", "score": 60, "weight": 0.25, "reason": "合规成本增加", "evidenceIds": ["evidence_015"] },
+        { "key": "credibility", "label": "证据可信度", "score": 95, "weight": 0.2, "reason": "官方法规", "evidenceIds": ["evidence_015"] },
+        { "key": "novelty", "label": "新颖程度", "score": 65, "weight": 0.15, "reason": "已知法规进入执行阶段", "evidenceIds": ["evidence_015"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 55, "weight": 0.1, "reason": "间接影响", "evidenceIds": ["evidence_015"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI 产品与应用"],
+    "historicalRelation": "continuation"
+  },
+  {
+    "id": "signal_012",
+    "title": "LangChain 发布 LangGraph 2.0，重构 Agent 编排范式",
+    "category": "ai_agents",
+    "eventDate": "2026-07-08",
+    "companyOrProductIds": ["langchain"],
+    "confirmedFacts": [
+      "LangChain 发布 LangGraph 2.0",
+      "引入基于状态图的 Agent 编排模型",
+      "支持人机协作节点（human-in-the-loop）",
+      "新增持久化和检查点功能",
+      "提供可视化调试工具"
+    ],
+    "analysis": "Agent 编排框架从简单链式调用进化为状态图模型，反映 Agent 应用复杂度的提升。",
+    "evidenceIds": ["evidence_016"],
+    "sourceIds": ["source_016"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 73,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 70, "weight": 0.3, "reason": "Agent 开发范式变化", "evidenceIds": ["evidence_016"] },
+        { "key": "product_impact", "label": "产品影响", "score": 75, "weight": 0.25, "reason": "Agent 开发者可直接受益", "evidenceIds": ["evidence_016"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方发布 + 开源", "evidenceIds": ["evidence_016"] },
+        { "key": "novelty", "label": "新颖程度", "score": 72, "weight": 0.15, "reason": "状态图模型是新范式", "evidenceIds": ["evidence_016"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 65, "weight": 0.1, "reason": "Agent 开发者关注", "evidenceIds": ["evidence_016"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI Agent", "开源项目"],
+    "historicalRelation": "acceleration"
+  },
+  {
+    "id": "signal_013",
+    "title": "Windsurf 被 OpenAI 收购，整合进 ChatGPT 生态",
+    "category": "ai_coding",
+    "eventDate": "2026-07-10",
+    "companyOrProductIds": ["windsurf", "openai"],
+    "confirmedFacts": [
+      "OpenAI 宣布收购 AI 编程工具 Windsurf（原 Codeium）",
+      "收购金额未公开",
+      "Windsurf 将整合进 ChatGPT 产品线",
+      "现有用户服务将维持至 2026 年底"
+    ],
+    "analysis": "OpenAI 通过收购进入 AI 编程 IDE 赛道，与 GitHub Copilot 形成内部竞争或互补。",
+    "evidenceIds": ["evidence_017", "evidence_018"],
+    "sourceIds": ["source_017", "source_018"],
+    "independentSourceCount": 2,
+    "importanceScore": {
+      "total": 76,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 75, "weight": 0.3, "reason": "AI 编程赛道格局变化", "evidenceIds": ["evidence_017"] },
+        { "key": "product_impact", "label": "产品影响", "score": 80, "weight": 0.25, "reason": "竞品被收购影响用户选择", "evidenceIds": ["evidence_017"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方公告 + 媒体报道", "evidenceIds": ["evidence_017", "evidence_018"] },
+        { "key": "novelty", "label": "新颖程度", "score": 80, "weight": 0.15, "reason": "AI 编程领域重大并购", "evidenceIds": ["evidence_017"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 60, "weight": 0.1, "reason": "Windsurf 用户直接受影响", "evidenceIds": ["evidence_018"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI 编程工具"],
+    "historicalRelation": "new",
+    "warnings": ["收购细节尚未完全公开"]
+  },
+  {
+    "id": "signal_014",
+    "title": "OpenAI Codex 独立应用上线，支持自主完成 GitHub Issues",
+    "category": "ai_agents",
+    "eventDate": "2026-07-11",
+    "companyOrProductIds": ["openai"],
+    "confirmedFacts": [
+      "OpenAI 发布独立 Codex 应用",
+      "可自主完成 GitHub Issues 分配的编程任务",
+      "支持自动创建 PR 和运行 CI/CD",
+      "运行在云端沙箱环境中",
+      "目前仅限 ChatGPT Pro 用户使用"
+    ],
+    "analysis": "OpenAI 将 Codex 从 API 功能升级为独立编程 Agent 产品，直接对标 GitHub Copilot Agent 模式和 Claude Code。",
+    "evidenceIds": ["evidence_019"],
+    "sourceIds": ["source_019"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 79,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 78, "weight": 0.3, "reason": "AI 编程 Agent 竞争加剧", "evidenceIds": ["evidence_019"] },
+        { "key": "product_impact", "label": "产品影响", "score": 82, "weight": 0.25, "reason": "新竞品进入市场", "evidenceIds": ["evidence_019"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方发布", "evidenceIds": ["evidence_019"] },
+        { "key": "novelty", "label": "新颖程度", "score": 75, "weight": 0.15, "reason": "独立应用是新形态", "evidenceIds": ["evidence_019"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 70, "weight": 0.1, "reason": "开发者可直接使用", "evidenceIds": ["evidence_019"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI Agent", "AI 编程工具"],
+    "historicalRelation": "new"
+  },
+  {
+    "id": "signal_015",
+    "title": "Notion AI 全面接入多模型支持，用户可自选 Claude/GPT/Gemini",
+    "category": "ai_products",
+    "eventDate": "2026-07-04",
+    "companyOrProductIds": ["notion"],
+    "confirmedFacts": [
+      "Notion AI 新增多模型切换功能",
+      "用户可选择 Claude、GPT-4o 或 Gemini",
+      "不额外收费，统一包含在 Notion AI 订阅中"
+    ],
+    "analysis": "AI 产品从绑定单一模型转向多模型策略，模型差异化缩小后产品层集成能力成为新竞争点。",
+    "evidenceIds": ["evidence_020"],
+    "sourceIds": ["source_020"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 64,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 58, "weight": 0.3, "reason": "AI 产品集成策略变化", "evidenceIds": ["evidence_020"] },
+        { "key": "product_impact", "label": "产品影响", "score": 65, "weight": 0.25, "reason": "多模型集成成为趋势", "evidenceIds": ["evidence_020"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方公告", "evidenceIds": ["evidence_020"] },
+        { "key": "novelty", "label": "新颖程度", "score": 60, "weight": 0.15, "reason": "多模型支持已有先例", "evidenceIds": ["evidence_020"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 60, "weight": 0.1, "reason": "产品经理可参考集成策略", "evidenceIds": ["evidence_020"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["AI 产品与应用"],
+    "historicalRelation": "continuation"
+  },
+  {
+    "id": "signal_016",
+    "title": "Hugging Face 推出 SmolLM 3，面向边缘设备的小模型",
+    "category": "open_source",
+    "eventDate": "2026-07-05",
+    "companyOrProductIds": ["hugging_face"],
+    "confirmedFacts": [
+      "Hugging Face 发布 SmolLM 3（3.2B 参数）",
+      "可在手机和边缘设备上运行",
+      "在同等尺寸模型中 MMLU 排名第一",
+      "Apache 2.0 开源许可",
+      "支持 ONNX 和 CoreML 导出"
+    ],
+    "analysis": "小模型优化持续推进，边缘部署场景逐渐成熟。与云端大模型形成互补。",
+    "evidenceIds": ["evidence_021"],
+    "sourceIds": ["source_021"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 65,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 60, "weight": 0.3, "reason": "边缘 AI 趋势", "evidenceIds": ["evidence_021"] },
+        { "key": "product_impact", "label": "产品影响", "score": 60, "weight": 0.25, "reason": "本地部署新选择", "evidenceIds": ["evidence_021"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方发布 + 开源", "evidenceIds": ["evidence_021"] },
+        { "key": "novelty", "label": "新颖程度", "score": 60, "weight": 0.15, "reason": "小模型优化是持续趋势", "evidenceIds": ["evidence_021"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 55, "weight": 0.1, "reason": "特定场景有参考价值", "evidenceIds": ["evidence_021"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["开源项目", "基础模型"],
+    "historicalRelation": "continuation"
+  },
+  {
+    "id": "signal_017",
+    "title": "Stability AI 发布 Stable Diffusion 4.0，引入可控视频编辑",
+    "category": "creative_tech",
+    "eventDate": "2026-07-09",
+    "companyOrProductIds": ["stability_ai"],
+    "confirmedFacts": [
+      "Stability AI 发布 Stable Diffusion 4.0",
+      "支持视频帧级别编辑和控制",
+      "引入 ControlNet 3.0 精确控制",
+      "开源模型权重（CreativeML Open RAIL++ 许可）"
+    ],
+    "analysis": "开源视频编辑工具的成熟降低了创意技术门槛。与 Midjourney V7 形成开源 vs 闭源竞争。",
+    "evidenceIds": ["evidence_022"],
+    "sourceIds": ["source_022"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 68,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 65, "weight": 0.3, "reason": "开源创意工具进展", "evidenceIds": ["evidence_022"] },
+        { "key": "product_impact", "label": "产品影响", "score": 65, "weight": 0.25, "reason": "降低视频编辑门槛", "evidenceIds": ["evidence_022"] },
+        { "key": "credibility", "label": "证据可信度", "score": 90, "weight": 0.2, "reason": "官方发布 + GitHub", "evidenceIds": ["evidence_022"] },
+        { "key": "novelty", "label": "新颖程度", "score": 70, "weight": 0.15, "reason": "视频编辑是新增能力", "evidenceIds": ["evidence_022"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 55, "weight": 0.1, "reason": "创意技术从业者关注", "evidenceIds": ["evidence_022"] }
+      ]
+    },
+    "confidence": "high",
+    "impactAreas": ["数字艺术和创意技术", "开源项目"],
+    "historicalRelation": "continuation"
+  },
+  {
+    "id": "signal_018",
+    "title": "Runway Gen-4 支持电影级视频生成，引发创意行业讨论",
+    "category": "creative_tech",
+    "eventDate": "2026-07-07",
+    "companyOrProductIds": ["runway"],
+    "confirmedFacts": [
+      "Runway 发布 Gen-4 视频生成模型",
+      "支持最长 2 分钟的高质量视频生成",
+      "引入镜头语言控制（推拉摇移）",
+      "多位独立电影人使用其完成短片"
+    ],
+    "analysis": "AI 视频生成能力接近实用水平，但创意行业接受度存在分歧。产品机会可能在辅助创作而非替代。",
+    "evidenceIds": ["evidence_023"],
+    "sourceIds": ["source_023"],
+    "independentSourceCount": 1,
+    "importanceScore": {
+      "total": 66,
+      "formulaVersion": "1.0.0",
+      "dimensions": [
+        { "key": "industry_impact", "label": "行业影响", "score": 62, "weight": 0.3, "reason": "创意工具能力边界扩展", "evidenceIds": ["evidence_023"] },
+        { "key": "product_impact", "label": "产品影响", "score": 60, "weight": 0.25, "reason": "创意工作流可能变化", "evidenceIds": ["evidence_023"] },
+        { "key": "credibility", "label": "证据可信度", "score": 85, "weight": 0.2, "reason": "官方 + 用户案例", "evidenceIds": ["evidence_023"] },
+        { "key": "novelty", "label": "新颖程度", "score": 70, "weight": 0.15, "reason": "视频质量提升明显", "evidenceIds": ["evidence_023"] },
+        { "key": "user_relevance", "label": "用户相关度", "score": 50, "weight": 0.1, "reason": "创意从业者关注", "evidenceIds": ["evidence_023"] }
+      ]
+    },
+    "confidence": "medium",
+    "impactAreas": ["数字艺术和创意技术"],
+    "historicalRelation": "continuation"
+  }
+]

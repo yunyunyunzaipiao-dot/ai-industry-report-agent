@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "report_demo_ai_coding_202607",
+  "config": {
+    "id": "config_demo_001",
+    "title": "AI 编程 Agent 竞争格局与用户需求报告",
+    "researchQuestion": "过去30天AI编程Agent的竞争重点发生了哪些变化？主流产品在核心能力上如何比较？公开用户反馈中哪些问题高频且尚未被充分解决？",
+    "dateRange": { "start": "2026-06-11", "end": "2026-07-11", "basis": "event_date" },
+    "focusAreas": ["AI编程工具", "AI Agent"],
+    "competitorNames": ["ChatGPT", "Claude", "Gemini", "Perplexity"],
+    "targetAudience": "ai_product_manager",
+    "depth": "standard",
+    "dataMode": "demo",
+    "language": "zh-CN",
+    "createdAt": "2026-07-11T10:00:00+08:00",
+    "updatedAt": "2026-07-11T10:05:00+08:00"
+  },
+  "status": "completed",
+  "generatedAt": "2026-07-11T10:05:00+08:00",
+  "executiveSummary": {
+    "headline": "AI 编程 Agent 竞争重点从代码生成转向任务可靠性与安全控制",
+    "keyFindings": [
+      "GitHub Copilot、OpenAI Codex 相继推出 Agent 模式，AI 编程工具竞争进入 Agent 阶段",
+      "上下文遗忘（24.6%）和费用不可控（17.5%）是用户最高频痛点",
+      "Cursor 完成 2 亿美元 C 轮融资，估值 90 亿美元，赛道资本热度持续",
+      "Claude 4.5 和 GPT-5 同月发布，基础模型竞争转向可靠性和安全性",
+      "成本可控性和文件安全是当前竞品普遍未充分满足的高优先级需求"
+    ],
+    "majorRisks": [
+      "本报告使用 Demo 模拟数据，不能代表真实市场状况",
+      "用户反馈样本仅来自公开社区，存在平台偏差",
+      "竞品功能判断基于公开信息，可能存在时效性限制"
+    ]
+  },
+  "sources": [
+    { "id": "source_001", "title": "GPT-5 Official Announcement", "url": "https://openai.com/blog/gpt-5", "publisher": "OpenAI", "sourceType": "official_announcement", "tier": "A", "isPrimary": true, "publishedAt": "2026-07-02", "eventDate": "2026-07-02", "accessedAt": "2026-07-11", "relatedProductIds": ["openai"], "status": "active" },
+    { "id": "source_002", "title": "GPT-5 Analysis: What's New", "url": "https://techcrunch.com/2026/07/02/gpt-5-analysis", "publisher": "TechCrunch", "sourceType": "media", "tier": "B", "isPrimary": false, "publishedAt": "2026-07-02", "accessedAt": "2026-07-11", "relatedProductIds": ["openai"], "status": "active" },
+    { "id": "source_003", "title": "Claude 4.5 Release Notes", "url": "https://anthropic.com/blog/claude-4-5", "publisher": "Anthropic", "sourceType": "official_announcement", "tier": "A", "isPrimary": true, "publishedAt": "2026-07-05", "eventDate": "2026-07-05", "accessedAt": "2026-07-11", "relatedProductIds": ["anthropic"], "status": "active" },
+    { "id": "source_004", "title": "Cursor Series C Funding", "url": "https://cursor.com/blog/series-c", "publisher": "Anysphere", "sourceType": "official_announcement", "tier": "A", "isPrimary": true, "publishedAt": "2026-07-03", "accessedAt": "2026-07-11", "relatedProductIds": ["cursor"], "status": "active" },
+    { "id": "source_006", "title": "GitHub Copilot Agent Mode", "url": "https://github.blog/copilot-agent-mode", "publisher": "GitHub", "sourceType": "official_announcement", "tier": "A", "isPrimary": true, "publishedAt": "2026-07-06", "accessedAt": "2026-07-11", "relatedProductIds": ["github_copilot"], "status": "active" },
+    { "id": "source_009", "title": "Claude Agent SDK", "url": "https://github.com/anthropics/claude-agent-sdk", "publisher": "Anthropic", "sourceType": "github", "tier": "A", "isPrimary": true, "publishedAt": "2026-07-07", "accessedAt": "2026-07-11", "relatedProductIds": ["anthropic"], "status": "active" },
+    { "id": "source_014", "title": "AI Coding Tools User Feedback Analysis", "url": "https://demo.local/feedback-analysis", "publisher": "Demo Dataset", "sourceType": "user_import", "tier": "C", "isPrimary": true, "publishedAt": "2026-07-11", "accessedAt": "2026-07-11", "relatedProductIds": [], "status": "active" }
+  ],
+  "evidence": [
+    { "id": "evidence_001", "kind": "fact", "sourceIds": ["source_001"], "claimType": "fact", "statement": "OpenAI 发布 GPT-5，支持多模态推理和长期记忆", "observedAt": "2026-07-11", "confidence": "high", "supportsEntityIds": ["signal_001"] },
+    { "id": "evidence_003", "kind": "fact", "sourceIds": ["source_003"], "claimType": "fact", "statement": "Claude 4.5 在 SWE-bench 上达到 72% 解决率", "observedAt": "2026-07-11", "confidence": "high", "supportsEntityIds": ["signal_002"] },
+    { "id": "evidence_006", "kind": "fact", "sourceIds": ["source_006"], "claimType": "fact", "statement": "GitHub Copilot 推出 Agent 模式公测", "observedAt": "2026-07-11", "confidence": "high", "supportsEntityIds": ["signal_004"] },
+    { "id": "evidence_014", "kind": "user_feedback", "sourceIds": ["source_014"], "claimType": "fact", "statement": "126 条去重反馈中，31 条涉及上下文遗忘，22 条涉及费用不可控", "observedAt": "2026-07-11", "confidence": "medium", "supportsEntityIds": ["signal_010"], "limitations": ["样本仅来自公开社区"] },
+    { "id": "ev_gap_01", "kind": "calculation", "sourceIds": ["source_014"], "claimType": "analysis", "statement": "成本可控性需求频率 17.5%，但 4 个竞品均仅提供基础用量查询", "observedAt": "2026-07-11", "confidence": "medium", "supportsEntityIds": ["gap_001"] },
+    { "id": "ev_opp_01", "kind": "user_feedback", "sourceIds": ["source_014"], "claimType": "analysis", "statement": "上下文遗忘和费用不可控是最频繁的用户痛点", "observedAt": "2026-07-11", "confidence": "medium", "supportsEntityIds": ["opportunity_001"] }
+  ],
+  "industrySignals": [
+    { "id": "signal_001", "title": "OpenAI 发布 GPT-5，引入原生多模态推理与长期记忆", "category": "foundation_models", "eventDate": "2026-07-02", "companyOrProductIds": ["openai"], "confirmedFacts": ["OpenAI 于 2026-07-02 正式发布 GPT-5", "支持原生多模态输入", "新增长期记忆能力", "上下文窗口扩展至 1M tokens"], "analysis": "基础模型竞争从参数规模转向实际可用性和用户体验。", "evidenceIds": ["evidence_001"], "sourceIds": ["source_001", "source_002"], "independentSourceCount": 2, "importanceScore": { "total": 92, "formulaVersion": "1.0.0", "dimensions": [{"key":"industry_impact","label":"行业影响","score":95,"weight":0.3,"reason":"影响整个基础模型竞争格局","evidenceIds":["evidence_001"]},{"key":"product_impact","label":"产品影响","score":90,"weight":0.25,"reason":"改变产品设计方向","evidenceIds":["evidence_001"]},{"key":"credibility","label":"证据可信度","score":95,"weight":0.2,"reason":"官方+媒体验证","evidenceIds":["evidence_001"]},{"key":"novelty","label":"新颖程度","score":90,"weight":0.15,"reason":"长期记忆首次原生集成","evidenceIds":["evidence_001"]},{"key":"user_relevance","label":"用户相关度","score":88,"weight":0.1,"reason":"改善日常体验","evidenceIds":["evidence_001"]}] }, "confidence": "high", "impactAreas": ["AI 产品与应用", "基础模型"], "historicalRelation": "new" },
+    { "id": "signal_004", "title": "GitHub Copilot 推出 Agent 模式，支持自主规划多步任务", "category": "ai_coding", "eventDate": "2026-07-06", "companyOrProductIds": ["github_copilot"], "confirmedFacts": ["GitHub Copilot 推出 Agent 模式公测", "支持自主规划、分解和执行多步编程任务", "可自动运行终端命令和测试", "集成 GitHub Issues 工作流"], "analysis": "GitHub 将 Copilot 从代码补全升级为编程 Agent，AI 编程竞争进入 Agent 阶段。", "evidenceIds": ["evidence_006"], "sourceIds": ["source_006"], "independentSourceCount": 1, "importanceScore": { "total": 85, "formulaVersion": "1.0.0", "dimensions": [{"key":"industry_impact","label":"行业影响","score":85,"weight":0.3,"reason":"GitHub 体量改变格局","evidenceIds":["evidence_006"]},{"key":"product_impact","label":"产品影响","score":90,"weight":0.25,"reason":"Agent 模式是重大升级","evidenceIds":["evidence_006"]},{"key":"credibility","label":"证据可信度","score":95,"weight":0.2,"reason":"官方发布","evidenceIds":["evidence_006"]},{"key":"novelty","label":"新颖程度","score":80,"weight":0.15,"reason":"从补全到 Agent 是质变","evidenceIds":["evidence_006"]},{"key":"user_relevance","label":"用户相关度","score":80,"weight":0.1,"reason":"开发者直接受益","evidenceIds":["evidence_006"]}] }, "confidence": "high", "impactAreas": ["AI 编程工具", "AI Agent"], "historicalRelation": "acceleration" },
+    { "id": "signal_010", "title": "Claude Code 用户反馈集中反映上下文遗忘和费用不可控", "category": "ai_coding", "eventDate": "2026-07-10", "companyOrProductIds": ["anthropic"], "confirmedFacts": ["基于公开社区 126 条去重反馈的分析", "31 条（24.6%）涉及上下文遗忘", "22 条（17.5%）涉及费用不可控", "18 条（14.3%）涉及误删文件风险"], "analysis": "AI 编程工具的核心痛点集中在可靠性和成本可控性上，而非模型能力本身。", "evidenceIds": ["evidence_014"], "sourceIds": ["source_014"], "independentSourceCount": 1, "importanceScore": { "total": 72, "formulaVersion": "1.0.0", "dimensions": [{"key":"industry_impact","label":"行业影响","score":60,"weight":0.3,"reason":"反映共性问题","evidenceIds":["evidence_014"]},{"key":"product_impact","label":"产品影响","score":85,"weight":0.25,"reason":"直接指导产品改进","evidenceIds":["evidence_014"]},{"key":"credibility","label":"证据可信度","score":75,"weight":0.2,"reason":"社区样本存在偏差","evidenceIds":["evidence_014"]},{"key":"novelty","label":"新颖程度","score":60,"weight":0.15,"reason":"已知问题但量化有参考价值","evidenceIds":["evidence_014"]},{"key":"user_relevance","label":"用户相关度","score":85,"weight":0.1,"reason":"直接影响产品决策","evidenceIds":["evidence_014"]}] }, "confidence": "medium", "impactAreas": ["AI 编程工具"], "historicalRelation": "continuation", "warnings": ["样本仅来自公开社区"] }
+  ],
+  "competitors": [
+    { "id": "competitor_chatgpt", "name": "ChatGPT", "slug": "chatgpt", "officialUrl": "https://chat.openai.com", "positioning": "全能型 AI 助手", "targetUsers": ["普通消费者", "开发者", "企业用户"], "coreJobs": ["信息查询", "代码编写", "多模态理解"], "interactionModes": ["Web", "Mobile", "API"], "supportedPlatforms": ["Web", "iOS", "Android", "Desktop"], "pricingModel": "Free + Plus $20 + Pro $200", "capabilityAssessments": [
+      { "capabilityId": "multimodal_input", "status": "supported", "numericWeight": 1, "summary": "原生多模态输入", "evidenceIds": [], "verifiedAt": "2026-07-02" },
+      { "capabilityId": "code_execution", "status": "supported", "numericWeight": 1, "summary": "内置代码解释器", "evidenceIds": [], "verifiedAt": "2026-06-15" },
+      { "capabilityId": "agent_mode", "status": "supported", "numericWeight": 1, "summary": "Codex 独立 Agent", "evidenceIds": [], "verifiedAt": "2026-07-11" },
+      { "capabilityId": "safety_controls", "status": "partial", "numericWeight": 0.5, "summary": "基础安全控制", "evidenceIds": [], "verifiedAt": "2026-06-01" },
+      { "capabilityId": "local_deployment", "status": "unsupported", "numericWeight": 0, "summary": "仅云端", "evidenceIds": [], "verifiedAt": "2026-07-01" }
+    ], "updateIds": [], "sourceIds": ["source_001"], "lastVerifiedAt": "2026-07-11" },
+    { "id": "competitor_claude", "name": "Claude", "slug": "claude", "officialUrl": "https://claude.ai", "positioning": "注重安全性和代码的 AI 助手", "targetUsers": ["开发者", "研究人员", "分析师"], "coreJobs": ["代码编写", "长文本分析", "Agent 开发"], "interactionModes": ["Web", "Mobile", "API", "CLI"], "supportedPlatforms": ["Web", "iOS", "Android", "Desktop"], "pricingModel": "Free + Pro $20 + Team $30", "capabilityAssessments": [
+      { "capabilityId": "code_execution", "status": "supported", "numericWeight": 1, "summary": "代码执行 + CLI 终端", "evidenceIds": [], "verifiedAt": "2026-07-05" },
+      { "capabilityId": "agent_mode", "status": "supported", "numericWeight": 1, "summary": "Claude Code + Agent SDK", "evidenceIds": [], "verifiedAt": "2026-07-07" },
+      { "capabilityId": "safety_controls", "status": "supported", "numericWeight": 1, "summary": "Constitutional AI 2.0", "evidenceIds": [], "verifiedAt": "2026-07-05" },
+      { "capabilityId": "image_generation", "status": "unsupported", "numericWeight": 0, "summary": "不支持图像生成", "evidenceIds": [], "verifiedAt": "2026-07-01" },
+      { "capabilityId": "local_deployment", "status": "unsupported", "numericWeight": 0, "summary": "仅云端", "evidenceIds": [], "verifiedAt": "2026-07-01" }
+    ], "updateIds": [], "sourceIds": ["source_003"], "lastVerifiedAt": "2026-07-11" },
+    { "id": "competitor_gemini", "name": "Gemini", "slug": "gemini", "officialUrl": "https://gemini.google.com", "positioning": "Google 生态 AI 助手", "targetUsers": ["Google 用户", "研究人员", "企业"], "coreJobs": ["信息检索", "多模态理解", "Workspace 集成"], "interactionModes": ["Web", "Mobile", "API"], "supportedPlatforms": ["Web", "iOS", "Android"], "pricingModel": "Free + Advanced $20", "capabilityAssessments": [
+      { "capabilityId": "multimodal_input", "status": "supported", "numericWeight": 1, "summary": "原生多模态", "evidenceIds": [], "verifiedAt": "2026-07-01" },
+      { "capabilityId": "agent_mode", "status": "partial", "numericWeight": 0.5, "summary": "实验阶段", "evidenceIds": [], "verifiedAt": "2026-07-01", "limitations": ["Agent 能力尚在实验"] },
+      { "capabilityId": "team_collaboration", "status": "supported", "numericWeight": 1, "summary": "Workspace 集成", "evidenceIds": [], "verifiedAt": "2026-06-01" },
+      { "capabilityId": "local_deployment", "status": "partial", "numericWeight": 0.5, "summary": "Flash 开源可本地", "evidenceIds": [], "verifiedAt": "2026-07-04" },
+      { "capabilityId": "plugin_ecosystem", "status": "partial", "numericWeight": 0.5, "summary": "Workspace 扩展为主", "evidenceIds": [], "verifiedAt": "2026-06-01" }
+    ], "updateIds": [], "sourceIds": ["source_007"], "lastVerifiedAt": "2026-07-11", "comparabilityWarnings": ["Agent 能力尚在实验阶段"] },
+    { "id": "competitor_perplexity", "name": "Perplexity", "slug": "perplexity", "officialUrl": "https://perplexity.ai", "positioning": "AI 搜索引擎", "targetUsers": ["研究人员", "知识工作者"], "coreJobs": ["信息检索", "来源追踪"], "interactionModes": ["Web", "Mobile", "API"], "supportedPlatforms": ["Web", "iOS", "Android"], "pricingModel": "Free + Pro $20 + Enterprise $50", "capabilityAssessments": [
+      { "capabilityId": "web_browsing", "status": "supported", "numericWeight": 1, "summary": "核心能力，实时搜索+来源引用", "evidenceIds": [], "verifiedAt": "2026-07-01" },
+      { "capabilityId": "agent_mode", "status": "unsupported", "numericWeight": 0, "summary": "无 Agent 能力", "evidenceIds": [], "verifiedAt": "2026-07-01" },
+      { "capabilityId": "code_execution", "status": "partial", "numericWeight": 0.5, "summary": "基础代码能力", "evidenceIds": [], "verifiedAt": "2026-06-01" },
+      { "capabilityId": "team_collaboration", "status": "supported", "numericWeight": 1, "summary": "Enterprise 知识库", "evidenceIds": [], "verifiedAt": "2026-07-09" },
+      { "capabilityId": "long_term_memory", "status": "unsupported", "numericWeight": 0, "summary": "不支持", "evidenceIds": [], "verifiedAt": "2026-07-01" }
+    ], "updateIds": [], "sourceIds": ["source_011"], "lastVerifiedAt": "2026-07-11", "comparabilityWarnings": ["定位为搜索引擎，与全能助手不完全可比"] }
+  ],
+  "productUpdates": [
+    { "id": "update_gpt_01", "competitorId": "competitor_chatgpt", "title": "GPT-5 发布", "updateType": "major_feature", "eventDate": "2026-07-02", "summary": "多模态推理 + 长期记忆 + 1M 上下文", "affectedCapabilities": ["multimodal_input", "long_term_memory"], "evidenceIds": ["evidence_001"], "sourceIds": ["source_001"] },
+    { "id": "update_claude_01", "competitorId": "competitor_claude", "title": "Claude 4.5 + Agent SDK", "updateType": "major_feature", "eventDate": "2026-07-05", "summary": "SWE-bench 72% + Constitutional AI 2.0 + Agent SDK", "affectedCapabilities": ["code_execution", "agent_mode", "safety_controls"], "evidenceIds": ["evidence_003"], "sourceIds": ["source_003"] },
+    { "id": "update_copilot_01", "competitorId": "competitor_chatgpt", "title": "Copilot Agent 模式公测", "updateType": "major_feature", "eventDate": "2026-07-06", "summary": "自主规划和执行多步编程任务", "affectedCapabilities": ["agent_mode"], "evidenceIds": ["evidence_006"], "sourceIds": ["source_006"] },
+    { "id": "update_codex_01", "competitorId": "competitor_chatgpt", "title": "Codex 独立应用上线", "updateType": "major_feature", "eventDate": "2026-07-11", "summary": "自主完成 GitHub Issues 任务", "affectedCapabilities": ["agent_mode"], "evidenceIds": [], "sourceIds": [] }
+  ],
+  "datasets": [
+    { "id": "dataset_demo_001", "originalFileName": "ai-coding-feedback-demo.json", "mimeType": "application/json", "sizeBytes": 28672, "importedAt": "2026-07-11T09:55:00+08:00", "rowCountRaw": 65, "rowCountValid": 63, "rowCountDeduplicated": 63, "rowCountRejected": 2, "fieldMapping": { "text": "rawText", "date": "publishedAt", "sentiment": "sentiment", "themes": "themes" }, "detectedSensitiveFields": [], "excludedFields": [], "parsingWarnings": ["2 条记录被标记为重复"] }
+  ],
+  "feedback": [],
+  "feedbackThemes": [
+    { "id": "theme_context_memory", "name": "上下文遗忘", "description": "用户反映 Agent 在长对话或跨会话中遗忘之前的讨论内容", "category": "reliability", "dictionaryVersion": "1.0.0", "feedbackCount": 7, "frequencyRate": 0.111, "sentimentDistribution": { "positive": 0, "neutral": 0, "negative": 7, "mixed": 0, "unknown": 0 }, "averageSeverity": 4.0, "representativeFeedbackIds": ["fb_001", "fb_014", "fb_025"], "confidence": "medium", "limitations": ["样本来自公开社区"] },
+    { "id": "theme_cost_control", "name": "费用不可控", "description": "用户无法预测和控制使用成本", "category": "pricing", "dictionaryVersion": "1.0.0", "feedbackCount": 7, "frequencyRate": 0.111, "sentimentDistribution": { "positive": 0, "neutral": 0, "negative": 7, "mixed": 0, "unknown": 0 }, "averageSeverity": 4.3, "representativeFeedbackIds": ["fb_002", "fb_012", "fb_039"], "confidence": "medium", "limitations": ["样本来自公开社区"] },
+    { "id": "theme_code_quality", "name": "代码质量", "description": "对生成代码的准确性、风格和质量的评价", "category": "capability", "dictionaryVersion": "1.0.0", "feedbackCount": 7, "frequencyRate": 0.111, "sentimentDistribution": { "positive": 5, "neutral": 1, "negative": 1, "mixed": 0, "unknown": 0 }, "averageSeverity": 2.0, "representativeFeedbackIds": ["fb_004", "fb_013", "fb_024"], "confidence": "medium" },
+    { "id": "theme_file_safety", "name": "文件安全", "description": "Agent 误删或误改文件引发的安全担忧", "category": "reliability", "dictionaryVersion": "1.0.0", "feedbackCount": 6, "frequencyRate": 0.095, "sentimentDistribution": { "positive": 1, "neutral": 0, "negative": 5, "mixed": 0, "unknown": 0 }, "averageSeverity": 4.5, "representativeFeedbackIds": ["fb_003", "fb_029", "fb_049"], "confidence": "medium" },
+    { "id": "theme_productivity", "name": "效率提升", "description": "用户报告的开发效率提升体验", "category": "value", "dictionaryVersion": "1.0.0", "feedbackCount": 7, "frequencyRate": 0.111, "sentimentDistribution": { "positive": 7, "neutral": 0, "negative": 0, "mixed": 0, "unknown": 0 }, "representativeFeedbackIds": ["fb_005", "fb_013", "fb_016"], "confidence": "medium" }
+  ],
+  "needBasedSegments": [
+    { "id": "segment_safety_first", "name": "安全优先型开发者", "definingBehaviors": ["频繁提及文件安全和回滚", "对 Agent 自主操作持谨慎态度", "重视 git 集成"], "primaryNeeds": ["文件操作确认", "一键回滚", "修改预览"], "painPoints": ["误删文件", "不可逆修改"], "supportingFeedbackIds": ["fb_003", "fb_029", "fb_040"], "sampleCount": 12, "confidence": "medium", "limitations": ["基于行为聚类，不代表总体用户"] },
+    { "id": "segment_cost_sensitive", "name": "成本敏感型高频用户", "definingBehaviors": ["频繁提及费用和额度", "同时使用多个 AI 工具", "对定价变化敏感"], "primaryNeeds": ["预算控制", "使用量提醒", "可预测定价"], "painPoints": ["费用不可控", "额度不足"], "supportingFeedbackIds": ["fb_002", "fb_012", "fb_034"], "sampleCount": 10, "confidence": "medium", "limitations": ["基于行为聚类"] }
+  ],
+  "charts": [
+    {
+      "id": "chart_theme_freq",
+      "type": "bar",
+      "title": "用户反馈主题频率分布",
+      "description": "各主题在去重后的有效反馈中的出现次数",
+      "xKey": "theme",
+      "yKeys": ["count"],
+      "series": [{ "key": "count", "label": "反馈数", "unit": "条" }],
+      "data": [
+        { "theme": "上下文遗忘", "count": 7 },
+        { "theme": "费用不可控", "count": 7 },
+        { "theme": "代码质量", "count": 7 },
+        { "theme": "文件安全", "count": 6 },
+        { "theme": "效率提升", "count": 7 },
+        { "theme": "响应速度", "count": 4 },
+        { "theme": "多语言支持", "count": 3 },
+        { "theme": "团队协作", "count": 2 }
+      ],
+      "sampleSize": 63,
+      "dateRange": { "start": "2026-06-11", "end": "2026-07-11" },
+      "sourceIds": ["source_014"],
+      "methodology": "主题聚类后统计去重反馈数。一条反馈可关联多个主题，因此百分比之和可超过 100%。",
+      "unit": "条",
+      "limitations": ["样本仅来自公开社区", "模拟数据"]
+    },
+    {
+      "id": "chart_sentiment",
+      "type": "pie",
+      "title": "反馈情绪分布",
+      "description": "63 条有效反馈的情绪分类占比",
+      "nameKey": "label",
+      "valueKey": "value",
+      "series": [{ "key": "value", "label": "反馈数" }],
+      "data": [
+        { "label": "正面", "value": 22 },
+        { "label": "中性", "value": 6 },
+        { "label": "负面", "value": 35 }
+      ],
+      "sampleSize": 63,
+      "dateRange": { "start": "2026-06-11", "end": "2026-07-11" },
+      "sourceIds": ["source_014"],
+      "methodology": "基于文本情绪分析，非人工标注",
+      "limitations": ["情绪分类可能有误差", "模拟数据"]
+    },
+    {
+      "id": "chart_competitor_updates",
+      "type": "bar",
+      "title": "竞品近期重大更新次数（2026.06-07）",
+      "description": "各竞品在统计周期内的独立重大更新事件数",
+      "xKey": "competitor",
+      "yKeys": ["updates"],
+      "series": [{ "key": "updates", "label": "更新次数", "unit": "次" }],
+      "data": [
+        { "competitor": "ChatGPT", "updates": 4 },
+        { "competitor": "Claude", "updates": 3 },
+        { "competitor": "Gemini", "updates": 2 },
+        { "competitor": "Perplexity", "updates": 1 }
+      ],
+      "sampleSize": 10,
+      "dateRange": { "start": "2026-06-11", "end": "2026-07-11" },
+      "sourceIds": ["source_001", "source_003", "source_006"],
+      "methodology": "统计官方更新日志中的重大功能更新。补丁和文档修改不计入。",
+      "unit": "次",
+      "limitations": ["更新次数不等于产品质量", "仅统计公开信息"]
+    },
+    {
+      "id": "chart_positioning",
+      "type": "scatter",
+      "title": "产品定位二维图",
+      "description": "横轴：自动化程度（Agent 自主性）；纵轴：使用门槛（低→高）",
+      "xKey": "x",
+      "yKeys": ["y"],
+      "nameKey": "name",
+      "series": [{ "key": "y", "label": "使用门槛" }],
+      "data": [
+        { "name": "ChatGPT", "x": 70, "y": 20 },
+        { "name": "Claude", "x": 80, "y": 45 },
+        { "name": "Gemini", "x": 50, "y": 25 },
+        { "name": "Perplexity", "x": 25, "y": 15 }
+      ],
+      "sampleSize": 4,
+      "sourceIds": [],
+      "methodology": "基于产品公开能力和交互方式评估。评分包含主观判断成分。",
+      "limitations": ["评分含主观判断", "维度选择影响结论"]
+    },
+    {
+      "id": "chart_need_priority",
+      "type": "scatter",
+      "title": "用户需求优先级矩阵",
+      "description": "横轴：反馈频率；纵轴：平均严重程度（1-5）",
+      "xKey": "frequency",
+      "yKeys": ["severity"],
+      "nameKey": "need",
+      "series": [{ "key": "severity", "label": "严重程度" }],
+      "data": [
+        { "need": "上下文保持", "frequency": 7, "severity": 4.0 },
+        { "need": "预算控制", "frequency": 7, "severity": 4.3 },
+        { "need": "文件安全确认", "frequency": 6, "severity": 4.5 },
+        { "need": "响应速度", "frequency": 4, "severity": 3.0 },
+        { "need": "多语言支持", "frequency": 3, "severity": 2.0 },
+        { "need": "暗色模式", "frequency": 1, "severity": 1.0 }
+      ],
+      "sampleSize": 63,
+      "dateRange": { "start": "2026-06-11", "end": "2026-07-11" },
+      "sourceIds": ["source_014"],
+      "methodology": "频率为去重后关联反馈数，严重程度为该主题下反馈的平均值（1-5 分）",
+      "limitations": ["样本偏差", "严重程度为主观评估"]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "gap_001",
+      "userNeed": "预算控制与费用透明",
+      "themeIds": ["theme_cost_control"],
+      "feedbackCount": 7,
+      "frequencyRate": 0.111,
+      "averageSeverity": 4.3,
+      "competitorCoverage": [
+        { "competitorId": "competitor_chatgpt", "status": "partial", "weight": 0.5, "evidenceIds": [] },
+        { "competitorId": "competitor_claude", "status": "partial", "weight": 0.5, "evidenceIds": [] },
+        { "competitorId": "competitor_gemini", "status": "unsupported", "weight": 0, "evidenceIds": [] },
+        { "competitorId": "competitor_perplexity", "status": "unsupported", "weight": 0, "evidenceIds": [] }
+      ],
+      "marketSatisfactionRate": 0.25,
+      "calculationMethod": "supported=1, partial=0.5, unsupported=0, unknown 不计入分母。4 个竞品均可确认。",
+      "evidenceIds": ["ev_gap_01"],
+      "analysis": "高频且高严重程度的需求，但所有竞品仅提供基础用量查询，无预算上限和告警功能。",
+      "confidence": "medium",
+      "limitations": ["基于公开反馈样本", "竞品功能可能已有更新"]
+    },
+    {
+      "id": "gap_002",
+      "userNeed": "跨会话上下文保持",
+      "themeIds": ["theme_context_memory"],
+      "feedbackCount": 7,
+      "frequencyRate": 0.111,
+      "averageSeverity": 4.0,
+      "competitorCoverage": [
+        { "competitorId": "competitor_chatgpt", "status": "supported", "weight": 1, "evidenceIds": [] },
+        { "competitorId": "competitor_claude", "status": "partial", "weight": 0.5, "evidenceIds": [] },
+        { "competitorId": "competitor_gemini", "status": "partial", "weight": 0.5, "evidenceIds": [] },
+        { "competitorId": "competitor_perplexity", "status": "unsupported", "weight": 0, "evidenceIds": [] }
+      ],
+      "marketSatisfactionRate": 0.5,
+      "calculationMethod": "同上",
+      "evidenceIds": [],
+      "analysis": "GPT-5 通过长期记忆部分解决了该问题，但 Claude 和 Gemini 仍为部分支持。",
+      "confidence": "medium",
+      "limitations": ["GPT-5 长期记忆效果需验证"]
+    },
+    {
+      "id": "gap_003",
+      "userNeed": "文件操作安全确认与回滚",
+      "themeIds": ["theme_file_safety"],
+      "feedbackCount": 6,
+      "frequencyRate": 0.095,
+      "averageSeverity": 4.5,
+      "competitorCoverage": [
+        { "competitorId": "competitor_chatgpt", "status": "partial", "weight": 0.5, "evidenceIds": [] },
+        { "competitorId": "competitor_claude", "status": "supported", "weight": 1, "evidenceIds": [] },
+        { "competitorId": "competitor_gemini", "status": "unknown", "weight": null, "evidenceIds": [] },
+        { "competitorId": "competitor_perplexity", "status": "not_applicable", "weight": null, "evidenceIds": [] }
+      ],
+      "marketSatisfactionRate": 0.5,
+      "calculationMethod": "Gemini unknown 和 Perplexity not_applicable 不计入分母，仅 2 个竞品可确认。",
+      "evidenceIds": [],
+      "analysis": "严重程度最高的需求（4.5/5），Claude 的回滚功能获得正面评价，但其他竞品支持有限。",
+      "confidence": "medium",
+      "limitations": ["部分竞品状态未知"]
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "opportunity_001",
+      "title": "AI 编程工具预算控制与成本透明方案",
+      "hypothesis": "在 AI 编程工具中提供细粒度的预算控制、使用量预测和费用告警功能，可以解决用户最高频的痛点之一。",
+      "targetSegments": ["segment_cost_sensitive"],
+      "userProblem": "使用 AI 编程工具时费用不可预测，经常超出预期。用户需要在使用前知道成本、使用中看到消耗、达到上限时收到告警。",
+      "proposedConcept": "提供实时 token 消耗看板、每日/每周预算上限设置、费用告警通知、以及基于历史数据的成本预测功能。支持按项目分配预算。",
+      "expectedValue": "降低用户因费用失控而流失的风险，提升付费转化率。",
+      "industryEvidenceIds": ["evidence_001"],
+      "competitorEvidenceIds": ["ev_gap_01"],
+      "userEvidenceIds": ["ev_opp_01"],
+      "counterEvidenceIds": [],
+      "risks": ["预算控制可能降低用户使用频率和收入", "成本预测准确度可能不足", "实施复杂度较高"],
+      "validationSteps": ["用户访谈确认需求优先级", "竞品费用功能详细调研", "MVP 原型测试预算告警功能"],
+      "score": { "total": 78, "formulaVersion": "1.0.0", "dimensions": [{"key":"user_problem","label":"用户问题强度","score":85,"weight":0.3,"reason":"高频+高严重程度","evidenceIds":["ev_opp_01"]},{"key":"competitor_gap","label":"竞品缺口","score":80,"weight":0.25,"reason":"所有竞品均未充分满足","evidenceIds":["ev_gap_01"]},{"key":"industry_timing","label":"行业时机","score":70,"weight":0.2,"reason":"AI 编程工具进入成熟期","evidenceIds":[]},{"key":"evidence_quality","label":"证据质量","score":75,"weight":0.15,"reason":"多来源交叉验证","evidenceIds":[]},{"key":"verifiability","label":"可验证性","score":80,"weight":0.1,"reason":"可通过原型快速验证","evidenceIds":[]}] },
+      "confidence": "medium",
+      "status": "opportunity"
+    },
+    {
+      "id": "opportunity_002",
+      "title": "Agent 操作安全层：预览-确认-回滚机制",
+      "hypothesis": "为 AI 编程 Agent 提供操作预览、分步确认和一键回滚机制，可以显著降低用户信任门槛。",
+      "targetSegments": ["segment_safety_first"],
+      "userProblem": "Agent 自主修改文件时缺乏可见性和控制感，误删文件造成严重后果。",
+      "proposedConcept": "在 Agent 执行前展示修改预览（diff view），高危操作需用户确认，执行后支持一键回滚到任意历史状态。",
+      "expectedValue": "提升用户对 Agent 的信任度，降低因安全事故导致的流失。",
+      "industryEvidenceIds": [],
+      "competitorEvidenceIds": [],
+      "userEvidenceIds": [],
+      "counterEvidenceIds": [],
+      "risks": ["增加操作步骤降低效率", "用户可能嫌确认步骤繁琐", "回滚机制实现复杂"],
+      "validationSteps": ["用户测试确认流程可接受度", "对比有无确认机制的任务完成率", "调研竞品回滚功能使用率"],
+      "score": { "total": 75, "formulaVersion": "1.0.0", "dimensions": [{"key":"user_problem","label":"用户问题强度","score":90,"weight":0.3,"reason":"严重程度最高（4.5/5）","evidenceIds":[]},{"key":"competitor_gap","label":"竞品缺口","score":70,"weight":0.25,"reason":"Claude 有部分支持，其他有限","evidenceIds":[]},{"key":"industry_timing","label":"行业时机","score":70,"weight":0.2,"reason":"Agent 自主性持续提升","evidenceIds":[]},{"key":"evidence_quality","label":"证据质量","score":70,"weight":0.15,"reason":"社区样本有偏差","evidenceIds":[]},{"key":"verifiability","label":"可验证性","score":75,"weight":0.1,"reason":"可通过原型验证","evidenceIds":[]}] },
+      "confidence": "medium",
+      "status": "opportunity"
+    }
+  ],
+  "methodologySummary": [
+    "数据来源：Demo 模拟数据（明确标注，不代表真实市场）",
+    "行业信号：基于模拟的 18 条行业信息，覆盖 6 个领域",
+    "竞品分析：4 个竞品（ChatGPT/Claude/Gemini/Perplexity），功能判断基于公开信息",
+    "用户反馈：63 条有效反馈（去重后），来自模拟的公开社区数据",
+    "重要性评分公式：行业影响×30% + 产品影响×25% + 可信度×20% + 新颖度×15% + 相关度×10%",
+    "缺口分析：用户需求频率×严重程度 vs 竞品能力覆盖率",
+    "评分公式版本：1.0.0"
+  ],
+  "limitations": [
+    "本报告使用 Demo 模拟数据，所有结论仅用于展示产品流程，不代表真实市场状况",
+    "公开社区反馈存在平台偏差：发声用户多为高频使用者，沉默用户未被覆盖",
+    "竞品功能判断基于公开信息，可能不完整或已过期",
+    "情绪分析和主题聚类使用模型方法，存在误差",
+    "重要性评分为主观判断，仅供参考排序",
+    "产品机会是待验证假设，不是确定性结论",
+    "本报告不构成投资或商业保证"
+  ],
+  "agentRun": {
+    "id": "run_demo_001",
+    "reportId": "report_demo_ai_coding_202607",
+    "status": "completed",
+    "stages": [
+      { "name": "industry_scout", "status": "completed", "startedAt": "2026-07-11T10:00:00+08:00", "completedAt": "2026-07-11T10:00:30+08:00", "inputCount": 6, "outputCount": 18, "warningCodes": [], "publicSummary": "搜集到 18 条行业信号，覆盖全部 6 个领域" },
+      { "name": "competitor_researcher", "status": "completed", "startedAt": "2026-07-11T10:00:30+08:00", "completedAt": "2026-07-11T10:01:00+08:00", "inputCount": 4, "outputCount": 4, "warningCodes": ["competitor_comparability"], "publicSummary": "分析了 4 个竞品，各 10 项能力评估" },
+      { "name": "user_research_analyst", "status": "completed", "startedAt": "2026-07-11T10:01:00+08:00", "completedAt": "2026-07-11T10:01:30+08:00", "inputCount": 65, "outputCount": 63, "warningCodes": ["sample_bias"], "publicSummary": "处理 65 条反馈，63 条有效，2 条重复" },
+      { "name": "data_analyst", "status": "completed", "startedAt": "2026-07-11T10:01:30+08:00", "completedAt": "2026-07-11T10:02:00+08:00", "inputCount": 63, "outputCount": 5, "warningCodes": [], "publicSummary": "生成 5 个图表和统计结果" },
+      { "name": "product_strategist", "status": "completed", "startedAt": "2026-07-11T10:02:00+08:00", "completedAt": "2026-07-11T10:02:30+08:00", "inputCount": 63, "outputCount": 2, "warningCodes": [], "publicSummary": "识别 3 个缺口和 2 个产品机会" },
+      { "name": "report_editor", "status": "completed", "startedAt": "2026-07-11T10:02:30+08:00", "completedAt": "2026-07-11T10:03:00+08:00", "outputCount": 9, "warningCodes": [], "publicSummary": "生成 9 章节完整报告" },
+      { "name": "evidence_auditor", "status": "completed", "startedAt": "2026-07-11T10:03:00+08:00", "completedAt": "2026-07-11T10:03:30+08:00", "warningCodes": ["demo_data"], "publicSummary": "审计通过，所有事实有来源" }
+    ],
+    "startedAt": "2026-07-11T10:00:00+08:00",
+    "completedAt": "2026-07-11T10:03:30+08:00",
+    "promptVersion": "1.0.0-demo"
+  },
+  "audit": {
+    "id": "audit_demo_001",
+    "reportId": "report_demo_ai_coding_202607",
+    "passed": true,
+    "checkedAt": "2026-07-11T10:03:30+08:00",
+    "checksVersion": "1.0.0",
+    "issues": [
+      { "id": "audit_001", "severity": "info", "code": "demo_data", "message": "本报告使用 Demo 模拟数据，结论仅供展示", "relatedEntityIds": [], "suggestedAction": "切换到 Live 模式获取真实数据" }
+    ],
+    "sourceCoverageRate": 0.92,
+    "unresolvedUnknownCount": 2
+  }
+}
