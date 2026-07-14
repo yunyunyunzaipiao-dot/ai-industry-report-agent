@@ -3,8 +3,10 @@
 import { useState, useEffect, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { AgentProgressPanel } from "@/components/agent-progress/AgentProgressPanel";
-import type { AgentStageName, StageStatus } from "@/lib/types";
+import { ReportView } from "@/components/report-view/ReportView";
+import type { AgentStageName, StageStatus, ResearchReport } from "@/lib/types";
 import { AGENT_STAGE_ORDER, AGENT_STAGE_LABELS } from "@/lib/types";
+import sampleReport from "@/data/mock/sample-report.json";
 
 interface StageData {
   name: AgentStageName;
@@ -88,6 +90,7 @@ export default function ReportProgressPage({
     }))
   );
   const [isComplete, setIsComplete] = useState(false);
+  const [showReport, setShowReport] = useState(false);
   const [currentStage, setCurrentStage] = useState(0);
 
   const simulateProgress = useCallback(async () => {
@@ -136,12 +139,17 @@ export default function ReportProgressPage({
   }, [simulateProgress]);
 
   const handleViewReport = () => {
-    router.push("/report/demo");
+    setIsComplete(false);
+    setShowReport(true);
   };
 
   const handleCancel = () => {
     router.push("/configure");
   };
+
+  if (showReport) {
+    return <ReportView report={sampleReport as ResearchReport} />;
+  }
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
