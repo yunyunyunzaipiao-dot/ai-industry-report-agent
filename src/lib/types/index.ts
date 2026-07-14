@@ -564,13 +564,21 @@ export interface LLMProvider {
 export interface ReportStorage {
   save(report: ResearchReport): Promise<void>;
   getById(id: string): Promise<ResearchReport | null>;
-  list(): Promise<
-    Pick<ResearchReport, "id" | "status" | "generatedAt"> & {
-      config: Pick<ReportConfig, "title" | "researchQuestion" | "dataMode" | "createdAt">;
-    }[]
-  >;
+  list(): Promise<ReportListItem[]>;
   delete(id: string): Promise<void>;
 }
+
+export type ReportListItem = {
+  id: string;
+  status: string;
+  generatedAt?: string;
+  config: {
+    title?: string;
+    researchQuestion: string;
+    dataMode: string;
+    createdAt: string;
+  };
+};
 
 // === SSE 事件 ===
 
